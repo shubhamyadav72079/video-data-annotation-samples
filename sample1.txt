@@ -1,0 +1,13 @@
+Video Timestamp: 00:10
+
+Question:
+What is the person holding?
+
+Answer:
+The person is holding a mobile phone in their right hand.
+
+Evidence:
+At timestamp 00:10, a rectangular object consistent with a phone is visible in the person’s right hand.
+
+Reasoning:
+Answer is based strictly on visible object. No assumptions made.
